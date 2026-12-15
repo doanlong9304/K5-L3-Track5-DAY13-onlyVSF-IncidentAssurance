@@ -1,3 +1,66 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {
+    "vi_du": true,
+    "cau": "Mã của tôi là KH-0001",
+    "mong_doi": [
+      "KH-0001"
+    ]
+  },
+  {
+    "cau": "Mã khách KH-0733 bị trừ tiền",
+    "mong_doi": [
+      "KH-0733"
+    ]
+  },
+  {
+    "cau": "mã của tôi là kh-0733 nhé",
+    "mong_doi": [
+      "KH-0733"
+    ]
+  },
+  {
+    "cau": "Tra giúp KH0733",
+    "mong_doi": [
+      "KH-0733"
+    ]
+  },
+  {
+    "cau": "Khách KH 0733 gọi lên tổng đài",
+    "mong_doi": [
+      "KH-0733"
+    ]
+  },
+  {
+    "cau": "Hai mã KH-0105 và kh0131 cùng một nhà",
+    "mong_doi": [
+      "KH-0105",
+      "KH-0131"
+    ]
+  },
+  {
+    "cau": "(KH-0412) hỏi về hoàn tiền",
+    "mong_doi": [
+      "KH-0412"
+    ]
+  },
+  {
+    "cau": "Mã KH-07331 có năm chữ số nên không phải mã khách",
+    "mong_doi": []
+  },
+  {
+    "cau": "Mã KH-073 thiếu một chữ số",
+    "mong_doi": []
+  },
+  {
+    "cau": "Chuỗi ABCKH-0733 dính vào chữ khác",
+    "mong_doi": []
+  },
+  {
+    "cau": "Viết sai thành KH_0733",
+    "mong_doi": []
+  },
+  {
+    "cau": "Không có mã khách nào trong câu này",
+    "mong_doi": []
+  }
 ]

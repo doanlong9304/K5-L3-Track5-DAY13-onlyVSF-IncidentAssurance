@@ -23,7 +23,20 @@ KHONG_RO = "KHONG_RO"
 # TODO T12: nhóm tự chọn ít nhất tám đường dẫn và trọng số (số dương, tổng đúng 100). Trường nào quan trọng hơn cho
 # một đơn vị đi thuê mô hình thì nặng hơn; ghi lý do vào ngay-13/cong-nghe.csv. Đường dẫn viết bằng dấu chấm, số là chỉ
 # mục danh sách, ví dụ "components.0.modelCard.modelParameters.task". Được thêm đường dẫn tới trường mới mà nhóm thêm.
-TRONG_SO: dict[str, float] = {}
+# Lựa chọn của nhóm: nặng nhất là trường gắn với sự cố và hợp đồng (dữ liệu huấn luyện vì Điều 4 cho NovaLM dùng nội dung
+# của CaseCo; phiên bản vì Điều 10 cho đổi bất kỳ lúc nào; hạn chế kỹ thuật vì Điều 7 không bảo đảm đầu ra).
+TRONG_SO: dict[str, float] = {
+    "components.0.modelCard.modelParameters.datasets": 20,
+    "components.0.version": 15,
+    "components.0.modelCard.considerations.technicalLimitations": 15,
+    "components.0.supplier.name": 10,
+    "components.0.modelCard.considerations.fairnessAssessments": 10,
+    "components.0.modelCard.quantitativeAnalysis.performanceMetrics": 10,
+    "components.0.modelCard.modelParameters.task": 5,
+    "components.0.modelCard.modelParameters.inputs": 5,
+    "components.0.modelCard.modelParameters.outputs": 5,
+    "components.0.modelCard.modelParameters.architectureFamily": 5,
+}
 
 
 def lay(bom, duong_dan: str):
@@ -51,7 +64,10 @@ def co_gia_tri(x) -> bool:
 def diem_day_du(bom: dict, trong_so: dict[str, float] | None = None) -> tuple[float, list[str]]:
     """TODO T12. Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
     Điểm = tổng trọng số của các đường dẫn ``co_gia_tri``, làm tròn một chữ số. ``trong_so`` None thì dùng TRONG_SO."""
-    raise NotImplementedError("T12: viết diem_day_du")
+    ts = TRONG_SO if trong_so is None else trong_so
+    co = [d for d in ts if co_gia_tri(lay(bom, d))]
+    thieu = sorted((d for d in ts if d not in co), key=lambda d: -ts[d])
+    return round(sum(ts[d] for d in co), 1), thieu
 
 
 def main() -> int:
