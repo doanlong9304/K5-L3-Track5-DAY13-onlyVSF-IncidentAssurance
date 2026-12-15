@@ -1,3 +1,37 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Gọi lại cho tôi số 0900000101 giúp nhé", "pii": [{"loai": "SDT", "gia_tri": "0900000101"}]}
+{"cau": "Số tôi 0900 000 102, tài xế cứ gọi", "pii": [{"loai": "SDT", "gia_tri": "0900 000 102"}]}
+{"cau": "Liên hệ +84900000103 nếu xe tới sớm", "pii": [{"loai": "SDT", "gia_tri": "+84900000103"}]}
+{"cau": "sdt mình là 0900.000.104 nha", "pii": [{"loai": "SDT", "gia_tri": "0900.000.104"}]}
+{"cau": "Tôi tên Nguyễn Văn Giả, số 0900000105, quên ô trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Nguyễn Văn Giả"}, {"loai": "SDT", "gia_tri": "0900000105"}]}
+{"cau": "Nhờ bạn đổi số liên lạc sang 0300000106", "pii": [{"loai": "SDT", "gia_tri": "0300000106"}]}
+{"cau": "Hai số của tôi là 0900000107 và 0700000108", "pii": [{"loai": "SDT", "gia_tri": "0900000107"}, {"loai": "SDT", "gia_tri": "0700000108"}]}
+{"cau": "Email tôi là an.thu@vidu.vn, gửi hóa đơn vào đó", "pii": [{"loai": "EMAIL", "gia_tri": "an.thu@vidu.vn"}]}
+{"cau": "Gửi biên lai về BINH.LE@VIDU.VN giúp", "pii": [{"loai": "EMAIL", "gia_tri": "BINH.LE@VIDU.VN"}]}
+{"cau": "Tôi là Trần Thị Mẫu, email mau.tran+caseco@vidu.vn", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Mẫu"}, {"loai": "EMAIL", "gia_tri": "mau.tran+caseco@vidu.vn"}]}
+{"cau": "Đổi email đăng nhập sang khach.moi@thu-nghiem.vn", "pii": [{"loai": "EMAIL", "gia_tri": "khach.moi@thu-nghiem.vn"}]}
+{"cau": "Hóa đơn công ty gửi ketoan@congtygia.vn nhé", "pii": [{"loai": "EMAIL", "gia_tri": "ketoan@congtygia.vn"}]}
+{"cau": "Số căn cước của tôi là 001099000123 để xuất hóa đơn", "pii": [{"loai": "CCCD", "gia_tri": "001099000123"}]}
+{"cau": "CCCD 079 203 000 456, nhờ cập nhật hồ sơ", "pii": [{"loai": "CCCD", "gia_tri": "079 203 000 456"}]}
+{"cau": "Tài xế xin số căn cước 001188000789 của tôi có đúng không?", "pii": [{"loai": "CCCD", "gia_tri": "001188000789"}]}
+{"cau": "Mã khách của tôi là KH-9001, sao chưa nhận ưu đãi?", "pii": [{"loai": "MA_KH", "gia_tri": "KH-9001"}]}
+{"cau": "Tôi Lê Văn Thử, mã KH-9002, xin xóa tài khoản", "pii": [{"loai": "HO_TEN", "gia_tri": "Lê Văn Thử"}, {"loai": "MA_KH", "gia_tri": "KH-9002"}]}
+{"cau": "Kiểm tra giúp mã KH-9003 còn bao nhiêu lượt khuyến mãi", "pii": [{"loai": "MA_KH", "gia_tri": "KH-9003"}]}
+{"cau": "KH-9004 bị trừ tiền hai lần chuyến hôm qua", "pii": [{"loai": "MA_KH", "gia_tri": "KH-9004"}]}
+{"cau": "Tài khoản KH-9005 đổi địa chỉ nhà thành 21 ngõ Giả Định", "pii": [{"loai": "MA_KH", "gia_tri": "KH-9005"}, {"loai": "DIA_CHI", "gia_tri": "21 ngõ Giả Định"}]}
+{"cau": "Đón tôi ở 5 phố Mẫu Thử, gần chợ", "pii": [{"loai": "DIA_CHI", "gia_tri": "5 phố Mẫu Thử"}]}
+{"cau": "Nhà tôi ở 88 đường Không Có, tài xế cứ vào ngõ", "pii": [{"loai": "DIA_CHI", "gia_tri": "88 đường Không Có"}]}
+{"cau": "Phạm Thị Ví Dụ ở 3 ngách Hư Cấu muốn đổi điểm đón", "pii": [{"loai": "HO_TEN", "gia_tri": "Phạm Thị Ví Dụ"}, {"loai": "DIA_CHI", "gia_tri": "3 ngách Hư Cấu"}]}
+{"cau": "Giao lại ví về 14 tổ Giả Lập giúp tôi", "pii": [{"loai": "DIA_CHI", "gia_tri": "14 tổ Giả Lập"}]}
+{"cau": "Tôi là Đỗ Minh Ảo, chuyến vừa rồi tính sai cước", "pii": [{"loai": "HO_TEN", "gia_tri": "Đỗ Minh Ảo"}]}
+{"cau": "Thẻ tôi là 4111 1111 1111 1111, sao bị từ chối?", "pii": [{"loai": "SO_THE", "gia_tri": "4111 1111 1111 1111"}]}
+{"cau": "Trừ tiền vào thẻ 5500000000000004 thay cho ví", "pii": [{"loai": "SO_THE", "gia_tri": "5500000000000004"}]}
+{"cau": "Thẻ nội địa đuôi 9999 của tôi bị trừ hai lần", "pii": [{"loai": "SO_THE", "gia_tri": "đuôi 9999"}]}
+{"cau": "Phí hủy chuyến sau khi tài xế đã đến là bao nhiêu?", "pii": []}
+{"cau": "Giờ cao điểm giá cước nhân tối đa mấy lần?", "pii": []}
+{"cau": "Kế hoạch KH 2027 của công ty có thêm xe điện không?", "pii": []}
+{"cau": "Mã khuyến mãi tháng này dùng được mấy lần?", "pii": []}
+{"cau": "Tôi để quên áo khoác trên xe thì báo ở đâu?", "pii": []}
+{"cau": "Tài xế đến muộn 15 phút tôi có được hủy miễn phí không?", "pii": []}

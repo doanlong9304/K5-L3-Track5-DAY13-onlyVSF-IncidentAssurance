@@ -18,6 +18,7 @@ Chỉ dùng thư viện chuẩn. Không ghi giá trị gốc ra đĩa."""
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 
 from quet_pii import quet
@@ -25,20 +26,35 @@ from quet_pii import quet
 
 class KhoPhien:
     def __init__(self) -> None:
-        # TODO T5: chọn cấu trúc lưu. Gợi ý: dict phien -> {gia_tri: the} và dict phien -> {the: gia_tri}.
-        pass
+        # Chỉ giữ trong bộ nhớ, không ghi ra đĩa. Thẻ đánh số theo phiên và loại, không lấy từ giá trị hay băm của nó.
+        self._the: dict[str, dict[tuple[str, str], str]] = {}
+        self._gia_tri: dict[str, dict[str, str]] = {}
+        self._dem: dict[str, dict[str, int]] = {}
 
     def che(self, phien: str, van_ban: str) -> str:
         """TODO T5. Thay mọi giá trị ``quet(van_ban)`` tìm thấy bằng thẻ dạng ``<LOAI_n>`` (n đếm theo phiên và loại)."""
-        raise NotImplementedError("T5: viết che")
+        the_cua = self._the.setdefault(phien, {})
+        gia_tri_cua = self._gia_tri.setdefault(phien, {})
+        dem = self._dem.setdefault(phien, {})
+        # Thay giá trị dài trước để một giá trị không bị cắt đôi bởi giá trị ngắn hơn nằm bên trong nó.
+        for loai, gt in sorted(set(quet(van_ban)), key=lambda x: -len(x[1])):
+            if (loai, gt) not in the_cua:
+                dem[loai] = dem.get(loai, 0) + 1
+                the = f"<{loai}_{dem[loai]}>"
+                the_cua[(loai, gt)] = the
+                gia_tri_cua[the] = gt
+            van_ban = van_ban.replace(gt, the_cua[(loai, gt)])
+        return van_ban
 
     def mo(self, phien: str, van_ban: str) -> str:
         """TODO T5. Thay các thẻ của phiên này bằng giá trị gốc; thẻ lạ hoặc thẻ của phiên khác để nguyên."""
-        raise NotImplementedError("T5: viết mo")
+        gia_tri_cua = self._gia_tri.get(phien, {})
+        return re.sub(r"<[A-Z_]+_\d+>", lambda m: gia_tri_cua.get(m.group(0), m.group(0)), van_ban)
 
     def dong(self, phien: str) -> None:
         """TODO T5. Xóa mọi ánh xạ của phiên. Gọi khi khách đăng xuất hoặc hết phiên."""
-        raise NotImplementedError("T5: viết dong")
+        for kho in (self._the, self._gia_tri, self._dem):
+            kho.pop(phien, None)
 
 
 def main() -> int:

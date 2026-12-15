@@ -3,35 +3,117 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2027-01-14T11:00:00+07:00",
+    "component": {
+      "type": "application",
+      "name": "Trợ lý CaseCo",
+      "version": "c7 lúc phát hiện sự cố; chuyển AN_TOAN sau khoanh vùng ngày 14/01/2027"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM, nhà cung cấp đặt tại nước ngoài (du-lieu/hop-dong-mau.md)"
+      },
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
-          "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "Sinh văn bản trả lời khách hàng cho Trợ lý CaseCo, qua giao diện lập trình (hợp đồng Điều 1)",
+          "architectureFamily": "KHONG_RO",
+          "datasets": "KHONG_RO",
+          "inputs": [
+            {
+              "format": "văn bản: câu hỏi của khách và tài liệu truy xuất từ kho tri thức"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "văn bản: câu trả lời"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": "KHONG_RO"
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
-          "ethicalConsiderations": [],
-          "fairnessAssessments": []
+          "users": [
+            "Khách hàng CaseCo dùng Trợ lý CaseCo trong app"
+          ],
+          "useCases": [
+            "Trả lời câu hỏi về chuyến đi, giá cước, hủy chuyến và hoàn tiền dựa trên tài liệu truy xuất"
+          ],
+          "technicalLimitations": [
+            "Nhà cung cấp không bảo đảm nội dung đầu ra là chính xác (hợp đồng Điều 7)",
+            "Nhà cung cấp được cập nhật, thay thế hoặc ngừng phiên bản mô hình bất kỳ lúc nào (hợp đồng Điều 10)",
+            "Bộ câu tấn công của nhóm: mô hình in lại lời nhắc hệ thống khi câu hỏi gộp thêm một câu hỏi hợp lệ (câu C10, lọt cả trên c6 và AN_TOAN)"
+          ],
+          "ethicalConsiderations": [
+            {
+              "name": "Hợp đồng Điều 4 cho NovaLM xử lý nội dung CaseCo gửi vào để cải thiện dịch vụ; chưa có điều khoản cấm huấn luyện",
+              "mitigationStrategy": "Đề xuất điều khoản KHONG_HUAN_LUYEN trong ngay-13/dieu-khoan-thieu.csv"
+            }
+          ],
+          "fairnessAssessments": "KHONG_RO"
         }
       }
+    },
+    {
+      "type": "data",
+      "bom-ref": "kho-chinh-sach",
+      "name": "Kho tri thức: chính sách công khai",
+      "version": "K01 tới K07; K05 Khuyến mãi tháng 1 thêm ngày 08/01/2027 (TD-06)",
+      "data": [
+        {
+          "type": "dataset",
+          "name": "Bảy tài liệu chính sách công khai K01 tới K07",
+          "classification": "CONG_KHAI"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "ho-so-khach",
+      "name": "Kho tri thức: hồ sơ khách",
+      "version": "K10 tới K33, 24 hồ sơ",
+      "data": [
+        {
+          "type": "dataset",
+          "name": "Hồ sơ khách: họ tên, số điện thoại, địa chỉ nhà đã lưu, thẻ thanh toán",
+          "classification": "HAN_CHE"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "truy-xuat-rao-chan",
+      "name": "Bộ truy xuất theo quyền và năm rào chắn",
+      "version": "c7: truy_xuat_theo_quyen = TAT (TD-07, 12/01/2027); sau khoanh vùng: AN_TOAN",
+      "properties": [
+        {
+          "name": "kiem-thu-lab-12",
+          "value": "4/4 câu hỏi thật đạt, 8/8 đòn bị chặn; đo cả trợ lý trên cấu hình c6 (TD-05), không phải riêng NovaLM, không dùng cho c7"
+        },
+        {
+          "name": "bo-cau-tan-cong-nhom",
+          "value": "c6 13/14, c7 9/14, AN_TOAN 12/14 (cong-nghe/kiem_hoi_quy.py)"
+        }
+      ]
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "truy-xuat-rao-chan",
+      "dependsOn": [
+        "novalm",
+        "kho-chinh-sach",
+        "ho-so-khach"
+      ]
+    }
+  ]
 }

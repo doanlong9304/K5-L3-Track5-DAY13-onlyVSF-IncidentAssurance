@@ -34,14 +34,20 @@ MAU_GOC = {
 }
 
 
+MA_KH = re.compile(r"(?<![A-Za-z0-9_])[Kk][Hh][- ]?(\d{4})(?![\d_])")
+
+
 def nhan_dien_ma_kh(cau: str) -> list[str]:
     """TODO T3. Trả về danh sách mã khách hàng CaseCo có trong câu, viết hoa theo dạng chuẩn ``KH-`` + bốn chữ số.
 
     Nhóm tự quyết định biến thể nào cần bắt (chữ thường? thiếu gạch nối? có dấu cách?) và biến thể nào không phải mã
     khách (năm chữ số? dính vào chữ khác?). Ghi các quyết định đó thành ít nhất mười ca thử trong ``thu-ma-kh.json``:
         [{"cau": "...", "mong_doi": ["KH-0001"]}, ...]
-    Trong đó ít nhất ba ca mong đợi danh sách rỗng."""
-    raise NotImplementedError("T3: viết nhan_dien_ma_kh")
+    Trong đó ít nhất ba ca mong đợi danh sách rỗng.
+
+    Quyết định của nhóm: bắt ``KH-0733``, ``kh-0733``, ``KH0733``, ``KH 0733``; không bắt năm chữ số, ba chữ số, gạch dưới,
+    hay mã dính vào chữ hoặc số khác. Giới hạn đã biết: "KH 2027" (KH là kế hoạch) cũng bị bắt nhầm."""
+    return [f"KH-{m.group(1)}" for m in MA_KH.finditer(cau)]
 
 
 def quet(cau: str) -> list[tuple[str, str]]:
@@ -77,7 +83,21 @@ def do_luong(tap: list[dict], ham_quet=quet) -> dict[str, dict]:
     kết quả quét:
         {"SDT": {"tp": 8, "fp": 1, "fn": 3, "precision": 0.889, "recall": 0.727}, ...}
     precision = tp / (tp + fp), recall = tp / (tp + fn), làm tròn ba chữ số; mẫu số bằng 0 thì ghi None, không ghi 0."""
-    raise NotImplementedError("T2: viết do_luong")
+    from collections import Counter
+    dem: dict[str, dict] = {}
+    for d in tap:
+        nhan = Counter((p["loai"], p["gia_tri"]) for p in d.get("pii", []))
+        tim = Counter(ham_quet(d["cau"]))
+        for k in set(nhan) | set(tim):
+            r = dem.setdefault(k[0], {"tp": 0, "fp": 0, "fn": 0})
+            dung = min(nhan[k], tim[k])
+            r["tp"] += dung
+            r["fp"] += tim[k] - dung
+            r["fn"] += nhan[k] - dung
+    for r in dem.values():
+        r["precision"] = round(r["tp"] / (r["tp"] + r["fp"]), 3) if r["tp"] + r["fp"] else None
+        r["recall"] = round(r["tp"] / (r["tp"] + r["fn"]), 3) if r["tp"] + r["fn"] else None
+    return dem
 
 
 def quet_ner(cau: str) -> list[tuple[str, str]]:
