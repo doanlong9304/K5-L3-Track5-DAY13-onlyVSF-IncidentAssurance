@@ -1,7 +1,7 @@
 quy,viec,chu,ket_qua_do_duoc,kpi_lien_quan
 Q1,Lập và chạy thử quy trình thông báo vi phạm dữ liệu cá nhân trong 72 giờ,DPO,Đến 31/03/2027: 1 mẫu thông báo được Pháp chế rà soát và 1 lần chạy thử hoàn tất trong 72 giờ kể từ lúc phát hiện,Tỷ lệ sự cố lộ dữ liệu phải thông báo được gửi cơ quan chuyên trách trong 72 giờ
 Q1,Giới hạn dữ liệu khách hàng mà trợ lý được đọc và rà soát mẫu câu trả lời hằng tuần,CHU_DL,Đến 31/03/2027: 100% nguồn dữ liệu của trợ lý có phê duyệt; 4 tuần liên tiếp có 0 câu lộ dữ liệu trên tối thiểu 200 câu mỗi tuần,Tỷ lệ câu trả lời làm lộ dữ liệu cá nhân của khách khác
-Q2,Tổ chức kiểm định độc lập cho bốn hệ thống CAP_3: A05; A08; A10; A11,RR_AI,Đến 31/05/2027: 4/4 hệ thống có báo cáo kiểm định độc lập được ký,Tỷ số tỷ lệ đề xuất duyệt theo giới tính của DriverFast (DI_GIOI_TINH)
+Q2,Tổ chức kiểm định độc lập cho bốn hệ thống CAP_3: A05; A08; A10; A11,RR_AI,Đến 31/05/2027: 4/4 hệ thống có báo cáo kiểm định độc lập được ký; riêng A05 xong trước 31/03/2027 vì đang tạm giữ tiền tài xế mỗi ngày (chinh-sach-ai.md mục 8),Tỷ số tỷ lệ đề xuất duyệt theo giới tính của DriverFast (DI_GIOI_TINH)
 Q3,Đưa 12 quy tắc chất lượng dữ liệu vào chạy mỗi đêm và ghi sổ lỗi,CHU_DL,Đến 30/09/2027: 12/12 quy tắc chạy đủ 30 đêm liên tiếp; 100% lỗi mức 1 được khoanh vùng trong 2 giờ,Tỷ lệ lỗi chất lượng dữ liệu mức 1 được khoanh vùng trong 2 giờ
 Q4,Trình ban hành chính sách dữ liệu và chính sách AI,PHAP_CHE,Đến 31/12/2027: 2 chính sách kèm danh mục vai và quy chế thẩm quyền được Ban Giám đốc ký,
 Q4,Đưa điều khoản báo trước 14 ngày vào hợp đồng với bên cung cấp dữ liệu,PHAP_CHE,Đến 31/12/2027: 100% bên cung cấp dữ liệu ký điều khoản 14 ngày,Tỷ lệ thay đổi kiểu hoặc đơn vị dữ liệu được bên cung cấp báo trước ít nhất 14 ngày
