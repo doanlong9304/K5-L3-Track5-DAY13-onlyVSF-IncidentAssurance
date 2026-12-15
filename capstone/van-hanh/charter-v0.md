@@ -161,7 +161,11 @@ Nguồn: [Charter Ngày 4](https://github.com/iat-123/K5-L3-Track5-DAY04-2A20260
 
 ## Bảo đảm và sự cố
 
-Điền ở Ngày 13.
+- Chỉ huy sự cố và quyền tắt hệ thống AI: Trưởng phòng Rủi ro AI (RR_AI) là chỉ huy sự cố; không liên lạc được sau 5 phút thì Trưởng nhóm An ninh thông tin (AN_NINH) thay. Chỉ huy được tắt trợ lý hoặc chuyển sang chế độ AN_TOAN ngay, khoanh vùng trong 30 phút kể từ lúc phát hiện, không chờ duyệt; báo Ủy ban Quản trị AI trong 24 giờ, và chỉ Ủy ban được cho chạy lại. Xem [so-tay-su-co.md](so-tay-su-co.md).
+- Thông báo: vi phạm dữ liệu cá nhân thì DPO gửi cơ quan chuyên trách chậm nhất 72 giờ kể từ khi phát hiện, sau khi Pháp chế rà (Luật 91/2025/QH15, Điều 23), và báo cho mọi khách bị lộ. Sự cố AI nghiêm trọng thì Trưởng phòng Rủi ro AI và Pháp chế gửi báo cáo sơ bộ theo Luật 134/2025/QH15, Điều 12: 72 giờ hoặc 5 ngày làm việc, tính từ lúc xác nhận sự cố. Số điều và thời hạn chờ Pháp chế kiểm ở văn bản gốc.
+- Điều khoản bắt buộc trong hợp đồng với nhà cung cấp AI: không dùng dữ liệu của CaseCo để huấn luyện hay cải thiện mô hình; báo sự cố trong 24 giờ; nơi lưu và xử lý dữ liệu theo phụ lục; danh sách bên xử lý phụ, báo trước 30 ngày khi đổi; quyền kiểm toán và báo cáo bảo đảm hằng năm; báo trước 30 ngày khi đổi hoặc ngừng phiên bản mô hình; trả và xóa dữ liệu trong 30 ngày khi chấm dứt. Trưởng phòng Pháp chế rà trước khi ký, DPO cùng rà phần dữ liệu. Xem [dieu-khoan-thieu.csv](../../ngay-13/dieu-khoan-thieu.csv).
+- Các chỉ số quản trị: 9 chỉ số trong [kpi.csv](kpi.csv), mỗi chỉ số có chủ đọc theo tần suất riêng; chỉ số tự động cảnh báo ngay khi chạm ngưỡng. Trưởng phòng Rủi ro AI tổng hợp hằng tháng báo Ủy ban Quản trị AI; Ủy ban báo Hội đồng dữ liệu hằng quý.
+- Lộ trình 12 tháng: từ mức trưởng thành 2 lên 3 trước 31/12/2027, mỗi việc có chủ riêng trong [lo-trinh.csv](lo-trinh.csv). Giám đốc Rủi ro (CRO), chủ trì Ủy ban Quản trị AI, chịu trách nhiệm chung về lộ trình.
 
 > Thay dòng "Điền ở Ngày 13." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >

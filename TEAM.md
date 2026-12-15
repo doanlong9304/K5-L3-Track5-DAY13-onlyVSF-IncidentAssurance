@@ -64,3 +64,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Rà soát capstone và chọn ba chỗ không khớp giữa các ngày để sửa. Hoàn thiện mục "Quản trị AI" trong charter, đồng bộ năm file `chat-luong/` từ repo Ngày 4 và cập nhật link Lineage. Hoàn thiện 8 chỉ số trong `kpi.csv` và lộ trình 12 tháng với năm việc ưu tiên, mỗi việc có chủ, hạn và kết quả đo được.
 - Điều học được: Mỗi con số phải được kiểm ở file gốc. Tôi từng ghi SLA 2/24/72 giờ nằm trong hợp đồng chất lượng, nhưng khi mở file thì SLA nằm ở `sla.csv` và chỉ có 2 giờ và 24 giờ. Một chỉ số chỉ dùng được khi có công thức, mục tiêu bằng số, chủ và nguồn dữ liệu. Các file quản trị phụ thuộc nhau, nên sửa một chỗ phải rà lại những chỗ dẫn tới nó.
+
+### @iat-123
+
+- Việc đã làm: Hoàn thiện `capstone/bao-ve/bao-ve.md` mục 2–3 (kịch bản 7 phút và câu trả lời cho ba câu hỏi chung). Chạy diễn tập Lab 13 năm bước trên nhật ký 446 lượt: đếm 12 lượt lộ của 10 khách, khoanh vùng bằng chế độ AN_TOAN và thử lại ra 0/12 câu còn lộ. Làm chu trình 1 (phân loại bốn báo cáo) và chu trình 2 (bảy điều khoản còn thiếu trong hợp đồng với NovaLM). Viết mục "Bảo đảm và sự cố" của charter và sửa sổ tay sự cố sau diễn tập.
+- Điều học được: Đếm bằng nhật ký chứ không tin lời kể: "chỉ một trường hợp" thực ra là 12 lượt, 10 khách. Kết quả kiểm thử 8/8 chỉ có giá trị với đúng cấu hình đã thử; một thay đổi không ai duyệt (TD-07) là đủ làm nó mất hiệu lực.
