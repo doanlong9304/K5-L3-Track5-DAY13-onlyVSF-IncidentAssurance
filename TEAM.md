@@ -59,3 +59,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @doanlong9304
+
+- Việc đã làm: Rà soát capstone và chọn ba chỗ không khớp giữa các ngày để sửa. Hoàn thiện mục "Quản trị AI" trong charter, đồng bộ năm file `chat-luong/` từ repo Ngày 4 và cập nhật link Lineage. Hoàn thiện 8 chỉ số trong `kpi.csv` và lộ trình 12 tháng với năm việc ưu tiên, mỗi việc có chủ, hạn và kết quả đo được.
+- Điều học được: Mỗi con số phải được kiểm ở file gốc. Tôi từng ghi SLA 2/24/72 giờ nằm trong hợp đồng chất lượng, nhưng khi mở file thì SLA nằm ở `sla.csv` và chỉ có 2 giờ và 24 giờ. Một chỉ số chỉ dùng được khi có công thức, mục tiêu bằng số, chủ và nguồn dữ liệu. Các file quản trị phụ thuộc nhau, nên sửa một chỗ phải rà lại những chỗ dẫn tới nó.
